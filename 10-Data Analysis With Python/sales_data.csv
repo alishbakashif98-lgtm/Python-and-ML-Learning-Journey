@@ -1,0 +1,31 @@
+Transaction ID,Date,Product Category,Product Name,Units Sold,Unit Price,Total Revenue,Region,Payment Method
+10001,2024-01-01,Electronics,iPhone 14 Pro,2,999.99,1999.98,North,Credit Card
+10002,2024-01-02,Home Appliances,Dyson V11 Vacuum,1,499.99,499.99,South,PayPal
+10003,2024-01-03,Clothing,"Levi's 501 Jeans",3,69.99,209.97,East,Credit Card
+10004,2024-01-04,Books,The Da Vinci Code,4,15.99,63.96,West,Debit Card
+10005,2024-01-05,Beauty Products,Neutrogena Skincare Set,1,89.99,89.99,Central,PayPal
+10006,2024-01-06,Electronics,Samsung Galaxy S23,1,799.99,799.99,North,Credit Card
+10007,2024-01-07,Electronics,Sony WH-1000XM5,2,399.99,799.98,East,Debit Card
+10008,2024-01-08,Home Appliances,Instant Pot Duo 7-in-1,2,99.99,199.98,West,Credit Card
+10009,2024-01-09,Clothing,Nike Air Max Shoes,1,120.00,120.00,South,PayPal
+10010,2024-01-10,Books,Atomic Habits,5,20.00,100.00,Central,Credit Card
+10011,2024-01-11,Beauty Products,L'Oreal Hair Serum,3,25.50,76.50,North,Debit Card
+10012,2024-01-12,Electronics,Apple MacBook Air M2,1,1199.00,1199.00,West,Credit Card
+10013,2024-01-13,Home Appliances,Philips Air Fryer,1,149.99,149.99,East,PayPal
+10014,2024-01-14,Clothing,Adidas Track Jacket,2,55.00,110.00,South,Credit Card
+10015,2024-01-15,Books,Sapiens by Yuval Noah,3,18.50,55.50,North,Debit Card
+10016,2024-01-16,Beauty Products,CeraVe Hydrating Cleanser,4,14.99,59.96,Central,Credit Card
+10017,2024-01-17,Electronics,Dell XPS 13 Laptop,1,999.00,999.00,East,PayPal
+10018,2024-01-18,Home Appliances,iRobot Roomba 694,1,274.99,274.99,West,Credit Card
+10019,2024-01-19,Clothing,Puma Running Shorts,2,30.00,60.00,South,Debit Card
+10020,2024-01-20,Books,Deep Work by Cal Newport,2,22.00,44.00,North,Credit Card
+10021,2024-01-21,Beauty Products,The Ordinary Niacinamide,5,6.00,30.00,East,PayPal
+10022,2024-01-22,Electronics,iPad Air 5th Gen,2,599.00,1198.00,Central,Credit Card
+10023,2024-01-23,Home Appliances,Keurig K-Mini Coffee Maker,1,79.99,79.99,West,Debit Card
+10024,2024-01-24,Clothing,Under Armour T-Shirt,4,25.00,100.00,South,Credit Card
+10025,2024-01-25,Books,Psychology of Money,3,16.00,48.00,North,PayPal
+10026,2024-01-26,Beauty Products,Maybelline Mascara,2,9.99,19.98,East,Credit Card
+10027,2024-01-27,Electronics,Logitech MX Master 3S,2,99.99,199.98,West,Debit Card
+10028,2024-01-28,Home Appliances,Nespresso Vertuo Pop,1,129.00,129.00,Central,Credit Card
+10029,2024-01-29,Clothing,Zara Casual Blazer,1,89.90,89.90,South,PayPal
+10030,2024-01-30,Books,"Thinking, Fast and Slow",2,21.50,43.00,North,Credit Card
