@@ -1,28 +1,34 @@
 # Python & Machine Learning Learning Journey
 
-A structured collection of hands-on Jupyter Notebooks documenting my progression from core Python programming and Object-Oriented Programming (OOP) to data manipulation, visualization, and feature engineering.
+A structured collection of hands-on Jupyter Notebooks documenting my progression from core Python programming and Object-Oriented Programming (OOP) to concurrency, data analysis, and feature engineering.
 
 ---
 
 ## Repository Structure
 
-| Module | Topic | Key Concepts Covered |
+| Folder | Topic | Key Concepts Covered |
 | :--- | :--- | :--- |
-| **01 – Python Basics** | Fundamentals & Control Flow | Variables, data types, operators, conditional statements, and loops |
-| **02 – Data Structures** | Built-in Collections | Lists, tuples, sets, dictionaries, and comprehensions |
-| **03 – Functions & Modules** | Modular Programming | Custom functions, lambda expressions, `map`/`filter`, and standard modules |
-| **04 – File & Exception Handling** | Error Management & I/O | Reading/writing files, `try-except` blocks, and custom exceptions |
-| **05 – OOP in Python** | Object-Oriented Design | Classes, objects, inheritance, polymorphism, encapsulation, and magic methods |
-| **06 – Numerical & Tabular Data** | NumPy & Pandas | N-dimensional arrays, broadcasting, DataFrames, indexing, grouping, and merging |
-| **07 – Data Visualization** | Matplotlib & Seaborn | Line, bar, scatter, histogram, box plots, heatmaps, and distribution analysis |
-| **08 – Feature Engineering** | Data Preprocessing | Handling missing values, outlier detection, encoding categorical variables, and feature scaling |
-| **09 – Machine Learning** *(Upcoming)* | Supervised & Unsupervised ML | Regression, classification, clustering, and model evaluation |
+| **1 – Python Basics** | Fundamentals & Syntax | Variables, data types, operators, and basic I/O |
+| **2 – Control Flow** | Decision Making & Loops | Conditional statements (`if-elif-else`), `for`/`while` loops, and loop control |
+| **3 – Data Structures** | Built-in Collections | Lists, tuples, sets, dictionaries, and comprehensions |
+| **4 – Functions** | Modular Programming | Custom functions, arguments, lambda expressions, `map`, and `filter` |
+| **5 – Modules** | Code Organization | Importing standard libraries, creating custom modules, and packages |
+| **6 – File Handling** | File I/O Operations | Reading/writing text and CSV files, file paths, and context managers |
+| **7 – Exception Handling** | Error Management | `try-except-else-finally` blocks and custom exceptions |
+| **8 – Class and Objects** | Object-Oriented Programming | Classes, objects, inheritance, polymorphism, encapsulation, and magic methods |
+| **9 – Advance Python Concepts** | Advanced Language Features | Iterators, generators, decorators, and closures |
+| **10 – Data Analysis With Python** | NumPy & Pandas | N-dimensional arrays, DataFrames, indexing, grouping, and data manipulation |
+| **11 – Working with Databases** | Database Integration | Connecting Python with SQL databases (`sqlite3`) and executing queries |
+| **12 – Logging in Python** | Application Logging | Configuring loggers, log levels (`DEBUG`, `INFO`, `ERROR`), and log files |
+| **13 – Multithreading and Multiprocessing** | Concurrency & Parallelism | Threads, processes, `ThreadPoolExecutor`, and performance optimization |
+| **14 – Memory Management** | Python Internals | Reference counting, garbage collection, and memory profiling |
+| **15 – Feature Engineering** | Data Preprocessing | Handling missing values, outlier detection, encoding categorical variables, and feature scaling |
 
 ---
 
 ## Tech Stack
 * **Language:** Python 3
-* **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn
+* **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn, SQLite3
 * **Environment:** Jupyter Notebook / VS Code
 
 ---
