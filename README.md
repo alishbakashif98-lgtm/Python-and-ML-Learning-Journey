@@ -25,7 +25,7 @@ A structured collection of hands-on Jupyter Notebooks documenting my progression
 | **15 – Feature Engineering** | Data Preprocessing | Handling missing values, outlier detection, encoding categorical variables, and feature scaling |
 | **16 - Machine Learning Fundamentals** | Supervised vs. Unsupervised Learning | ML workflow, train-test split, features & targets, overfitting vs. underfitting, and core concepts |
 | **17 - Linear Regression** | Simple & Multiple Linear Regression | Line/hyperplane equation (y_hat = wx + b), cost function (MSE), slope/intercept, R2 score, and salary prediction |
-
+| **18 - Logistic Regression** | Binary Classification | Linear score (`z`), sigmoid function, probability (`predict_proba`), accuracy (`accuracy_score`), confusion matrix, and insurance prediction |
 
 ---
 
