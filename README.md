@@ -1,6 +1,6 @@
 # Python & Machine Learning Learning Journey
 
-A structured collection of hands-on Jupyter Notebooks documenting my progression from core Python programming and Object-Oriented Programming (OOP) to concurrency, data analysis, and feature engineering.
+A structured collection of hands-on Jupyter Notebooks documenting my progression from core Python programming and Object-Oriented Programming (OOP) to concurrency, data analysis, feature engineering, and machine learning.
 
 ---
 
