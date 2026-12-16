@@ -23,6 +23,9 @@ A structured collection of hands-on Jupyter Notebooks documenting my progression
 | **13 – Multithreading and Multiprocessing** | Concurrency & Parallelism | Threads, processes, `ThreadPoolExecutor`, and performance optimization |
 | **14 – Memory Management** | Python Internals | Reference counting, garbage collection, and memory profiling |
 | **15 – Feature Engineering** | Data Preprocessing | Handling missing values, outlier detection, encoding categorical variables, and feature scaling |
+| **16 - Machine Learning Fundamentals** | Supervised vs. Unsupervised Learning | ML workflow, train-test split, features & targets, overfitting vs. underfitting, and core concepts |
+| **17 - Linear Regression** | Simple & Multiple Linear Regression | Line/hyperplane equation (y_hat = wx + b), cost function (MSE), slope/intercept, R2 score, and salary prediction |
+
 
 ---
 
